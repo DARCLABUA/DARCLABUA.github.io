@@ -197,7 +197,6 @@ footer nav a:hover { color: var(--fg); }
 
 /* ==== Terminal / ops-center styling ==== */
 :root {
-  --grid: rgba(235, 232, 225, .028);
   --glow: rgba(224, 74, 98, .16);
   --radius: 6px;
 }
@@ -205,8 +204,7 @@ body {
   background:
     radial-gradient(900px 520px at 85% -8%, var(--glow), transparent 65%),
     radial-gradient(700px 480px at -10% 40%, rgba(150, 0, 42, .10), transparent 70%),
-    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 32px 32px,
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 32px 32px,
+    url("circuit.svg") 0 0 / 400px 200px,
     var(--ink);
 }
 body::after {
@@ -244,8 +242,7 @@ body::after {
 .sponsor img { border-radius: var(--radius); filter: grayscale(.25) contrast(1.05); }
 .join { border-radius: 8px; position: relative; overflow: hidden;
   background:
-    linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 24px 24px,
-    linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 24px 24px,
+    url("circuit-light.svg") 0 0 / 400px 200px,
     var(--crimson-deep); }
 .qr { border-radius: 6px; }
 .report { border-radius: 4px; }
