@@ -23,7 +23,7 @@ assets/site.js                 "decrypt" effect on page text; timing settings at
 favicon.ico                    browser tab icon
 assets/darc-logo-animated.webp hero logo (plays its reveal animation once)
 assets/darc-logo.png           static logo (shown when reduced motion is on)
-assets/emblem.png              ring emblem used in the header
+assets/emblem.png              shield emblem used in the header
 assets/favicon-32.png, icon-180.png, icon-512.png  tab, home-screen and share icons
 assets/partin.png              faculty sponsor photo
 assets/apply-qr.png            QR code for the application form

@@ -47,7 +47,7 @@ p { margin: 0; }
 .mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: 20px; letter-spacing: .02em; text-decoration: none; }
 .mark span { color: var(--crimson); }
 .mark img { height: 34px; width: auto; }
-.hero-logo { width: clamp(150px, 20vw, 220px); height: auto; margin-bottom: 20px; }
+.hero-logo { width: clamp(200px, 26vw, 280px); height: auto; margin-bottom: 20px; }
 .nav { display: flex; gap: 20px; flex-wrap: wrap; font-family: var(--mono); font-size: 13px; }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a:hover { color: var(--fg); }
